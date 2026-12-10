@@ -19,7 +19,7 @@ My work includes ISO/IEC 27001 ISMS documentation, risk assessment, SIEM investi
 ## Certifications
 
 - CompTIA Security+
-- ISC2 Certified in Cybersecurity (CC)
+- ISC2 Certified in Cybersecurity (CC) (expired 2026)
 - ISO/IEC 27001 Foundation
 - Google Cybersecurity Professional Certificate
 
