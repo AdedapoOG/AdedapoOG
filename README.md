@@ -37,8 +37,8 @@ Conducted a simulated end-to-end phishing investigation covering email header an
 ### [Vulnerability assessment lab](https://github.com/AdedapoOG/Detection-Lab)
 Assessed a deliberately vulnerable Metasploitable 2 environment using Nmap, Nikto and service-specific testing, documenting findings, impact and remediation recommendations.
 
-### Third-party risk management — in progress
-Simulated supplier-risk project covering supplier inventory and tiering, security questionnaires, evidence review, residual-risk decisions, remediation tracking and management reporting, mapped to ISO/IEC 27001 Annex A 5.19–5.23 and NIST CSF 2.0 GV.SC.
+### [Third-party risk management](https://github.com/AdedapoOG/Third-Party-Risk-Management)
+Simulated supplier-risk project covering supplier inventory and tiering, security questionnaires, evidence review, residual-risk decisions, remediation tracking and management reporting, mapped to ISO/IEC 27001 Annex A 5.19–5.23 and NIST CSF 2.0 GV.SC. Four worked supplier assessments (approve with conditions, conditional, escalate, light-touch) and an evidence register.
 
 ## Tools and technologies
 
